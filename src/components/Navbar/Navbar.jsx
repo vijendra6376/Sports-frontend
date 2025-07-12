@@ -48,7 +48,7 @@ export default function Navbar() {
           <li onClick={()=>handleNavigate('/AllSports')}>All Sports</li>
           <li onClick={()=>handleNavigate('/Help')}>Help</li>
           <li onClick={()=>handleNavigate('/About')}>About</li>
-          <li onClick={()=>handleNavigate('/Theme')}>Mode</li>
+          {/* <li onClick={()=>handleNavigate('/Theme')}>Mode</li> */}
         </ul>
       </div>
     </div>

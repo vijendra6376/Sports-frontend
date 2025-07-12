@@ -46,7 +46,7 @@
     list-style: none;
     margin: 0;
     padding-right: 70px;
-    color:rgb(103, 64, 9);
+    color: #1e40af;
     font-size: 15.5px;
     font-weight: 600;
     transition: all 0.3s ease;
@@ -63,14 +63,14 @@
     position: absolute;
     width: 0%;
     height: 2px;
-    background: #b38639;
+    background:  #1e40af;
     bottom: -4px;
     left: 0;
     transition: width 0.3s ease;
   }
 
   .Right li:hover {
-    color: #9c6c2a;
+    color:  #1e40af;
   }
 
   .Right li:hover::after {
@@ -97,7 +97,7 @@
   .hamburger .bar {
     width: 26px;
     height: 3px;
-    background-color: #b38639;
+    background-color:  #1e40af;
     border-radius: 2px;
     transition: all 0.3s ease;
   }
@@ -106,6 +106,7 @@
   @media (max-width: 768px) {
     .hamburger {
       display: flex;
+      margin-left: 200px;
     }
 
     .Right {
