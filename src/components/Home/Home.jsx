@@ -29,8 +29,8 @@ export default function Home() {
             <h3>Players</h3>
             <p>View player profiles and assign them to teams.</p>
           </div> */}
-          <div className="card">
-            <h3>Equipment</h3>
+          <div className="card" onClick={() => navigate('/equipments')}>
+            <h3>Equipments</h3>
             <p>Track available equipment and issue records.</p>
           </div>
           <div className="card" onClick={()=> navigate('/Events')}>
