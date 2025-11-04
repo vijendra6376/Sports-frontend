@@ -2,6 +2,8 @@ import React from 'react';
 import './Home.css';
 import Teams from "../Teams/teams"
 import Events from "../Events/Events"
+import Scoreboard from '../Scoreboard/scoreboard';
+import Requests from '../Requests/requests'
 import { useNavigate } from 'react-router-dom';
 
 export default function Home() {
@@ -14,7 +16,7 @@ export default function Home() {
         <p>Your all-in-one solution to manage sports teams, equipment, events, and more.</p>
         <a href="/AllSports" className="explore-btn">Explore All Sports</a>
       </section>
-
+ 
       {/* Features Section */}
       <section className="features">
         <h2>Key Features</h2>
@@ -35,17 +37,16 @@ export default function Home() {
             <h3>Events</h3>
             <p>Schedule and manage matches or events.</p>
           </div>
-          <div className="card">
+          <div className="card" onClick={()=>navigate('/Scoreboard')}>
             <h3>Scoreboard</h3>
             <p>Real-time score tracking and updates.</p>
           </div>
-          <div className="card">
+          <div className="card" onClick={()=>navigate('/Requests')}>
             <h3>Requests</h3>
             <p>Handle equipment requests and approvals.</p>
           </div>
         </div>
       </section>
-
      
 
       {/* Theme Toggle (placeholder) */}

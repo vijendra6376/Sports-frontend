@@ -8,6 +8,8 @@ import Navbar from './components/Navbar/Navbar'
 import Theme from './components/Theme/Theme'
 import Teams from './components/Teams/teams'
 import Events from './components/Events/Events'
+import Requests from './components/Requests/requests'
+import Scoreboard from './components/Scoreboard/scoreboard'
 
 
 function App() {
@@ -28,6 +30,10 @@ function App() {
           <Route path="/Theme" element={<Theme></Theme>}></Route>
 
           <Route path="/Events" element={<Events/>}></Route>
+
+          <Route path="/Scoreboard" element={<Scoreboard/>}></Route>
+
+           <Route path="/Requests" element={<Requests/>}></Route>
           
           <Route path="*" element={<Navigate to="/" />} />
       </Routes>
