@@ -15,7 +15,7 @@ import Equipment from './components/Equipments/Equipment'
 function App() {
   return (
     <>
-      {/* <Navbar></Navbar> */}
+      <Navbar></Navbar>
       <Routes>
           <Route path="/Help" element={<Help></Help>}></Route>
           <Route path="/About" element={<About/>}></Route>
