@@ -1,6 +1,6 @@
 import React from 'react'
 
-export default function Theme() {
+export default function Login() {
   return (
     <div>Theme</div>
   )

@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react'
 
 export default function AllSports() {
   const sports_list = [
-    "Cricket", "Volleyball", "Basketball", "Badminton", "Kabaddi", "Kho-Kho", "Table Tennis"
+    "Cricket", "Volleyball", "Basketball", "Badminton", "Kabaddi", "Kho-Kho", "Table Tennis" , "Swimming" , "Tennis"
   ]
 
   const [selectedSport, setSelectedSport] = useState(sports_list[0])
